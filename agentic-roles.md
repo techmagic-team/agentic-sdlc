@@ -4,66 +4,35 @@
 
 ---
 
-## Agentic Project Manager
+## Agentic Product Owner
 
 ### Old way
-Daily standups, weekly status reports in PowerPoint, Gantt charts, timesheets, scope talks by email, resource planning in spreadsheets, risk registers kept by hand.
+Two separate roles — Project Manager chasing status updates and Gantt charts; BA/PO writing specs in Word and running backlog grooming meetings. Both spent most of their time on coordination, not decisions.
 
 ### New way
-Owns the client relationship and the money. Agents write status reports, spot risks, and forecast capacity. The human focuses on client trust, margin, and the calls only a person can make.
+One person owns the client relationship, the product direction, and the money. Agents handle status reports, draft requirements from workshop recordings, and groom the backlog. The human focuses on trust, judgment, and the calls only a person can make.
 
 ### Responsibilities
 - Own the client relationship — one person the client trusts
-- Protect margin — hours, burn rate, change orders, invoicing
-- Handle contracts — SOWs, SLAs, IP rules for AI-generated code
-- Manage scope — decide what is in, what is a change order
-- Share people and agents across projects
-- Handle escalations — the calls that need a human voice
-- Keep one source of truth for all decisions
-
-### Typical day
-Check agent-generated dashboards across 3 projects. Run a 15-minute client standup. Negotiate scope with another client. Move one developer to a different project. Approve invoices. Read the weekly client-sentiment report and flag one account that feels cold.
-
-### Tools
-Linear or Jira with AI, Epicflow or Monday for portfolio view, Forecast for capacity, Power BI for margin, Fireflies for meetings, custom status-report agents.
-
-### Coverage
-0.3–0.5 FTE per pod. Usually runs 2–3 projects at once.
-
-### What agents cannot do
-Read client mood on a call. Rebuild trust after a slip. Negotiate a contract. Own legal and financial risk.
-
----
-
-## Agentic PO/BA (Product Analyst)
-
-### Old way
-Client workshops with handwritten notes. Specs in Word. User stories in Jira. Traceability tables. UML diagrams. Long backlog grooming meetings. Demos prepped in PowerPoint.
-
-### New way
-One merged role: Product Owner proxy plus Business Analyst. Turns client language into clear specs that agents can build from without going back and forth.
-
-### Responsibilities
-- Run client discovery — workshops recorded and turned into draft requirements by AI
-- Write user stories with acceptance criteria sharp enough for coding and QA agents
-- Curate client-specific knowledge (their industry, systems, rules) into RAG so agents give relevant answers
-- Own the backlog day-to-day on behalf of the client
-- Make the small calls the client does not want to make; flag the big ones
+- Turn client language into specs clear enough for coding and QA agents to act on without going back and forth
+- Own the backlog — priorities, scope, and what counts as a change order
+- Protect margin — burn rate, invoicing, contracts, SOWs
+- Curate client-specific domain knowledge so agents give relevant answers
 - Check features against business intent, not just the letter of the spec
-- Spot when a "small tweak" is really a change order
-- Prep and run demos that build client trust
+- Handle escalations and the decisions the client does not want to make
+- Run demos that build trust
 
 ### Typical day
-Read AI-synthesized workshop notes and fix 2 of 8 draft stories. Answer 3 clarifying questions from coding agents. Groom the backlog with a planning agent. Catch a QA agent misreading a business rule. Run a client demo.
+Check agent-generated dashboards. Run a 15-minute client standup. Fix 2 of 8 AI-drafted stories from yesterday's workshop. Answer 3 clarifying questions from coding agents. Catch a QA agent misreading a business rule. Negotiate a scope change. Run a client demo.
 
 ### Tools
-Linear or Jira with AI, Notion or Confluence for client docs, Claude or Gemini for long-context synthesis, Otter or Fireflies for workshops, Miro with AI, custom GPTs loaded with client domain, Figma (for reviewing).
+Linear or Jira with AI, Notion or Confluence for client docs, Claude or Gemini for long-context synthesis, Otter or Fireflies for workshops, Miro with AI, Power BI for margin.
 
 ### Coverage
 1 FTE per pod. Client-facing every day.
 
-### Why this is the hardest role for agents to replace
-Engineers get out-competed by agents faster than domain judgment and client trust do. This person is the continuity the client pays for.
+### What agents cannot do
+Read client mood on a call. Rebuild trust after a slip. Negotiate a contract. Judge whether a feature is right for the business, not just correct against the spec.
 
 ---
 
@@ -269,12 +238,11 @@ LangSmith, Helicone, Braintrust for observability. Temporal for durable workflow
 
 | Role | FTE per pod | Client-facing |
 |---|---|---|
-| Project Manager | 0.3–0.5 | Yes |
-| PO/BA | 1 | Yes (daily) |
+| Product Owner | 1 | Yes (daily) |
 | Designer | 0.3–0.5 | Occasional |
 | Tech Lead | 1 | Occasional |
-| Engineers | 1–2 | Rare |
+| Engineers | 0–2 | Rare |
 | QA | 0.5–1 | Rare |
 | DevOps | 0.2–0.3 | No |
 
-Total: 4–6 humans per pod, doing what used to take 12–15 people. This is why hourly pricing is dying at agencies — the math does not work anymore, and clients know it. The shift is toward outcome-based and fixed-price-per-feature engagements.
+Total: 3–5 humans per pod, doing what used to take 12–15 people. This is why hourly pricing is dying at agencies — the math does not work anymore, and clients know it. The shift is toward outcome-based and fixed-price-per-feature engagements.
